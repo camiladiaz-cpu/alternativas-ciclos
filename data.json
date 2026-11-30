@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-11-30T14:42:18Z",
+    "updatedAt":  "2026-11-30T15:41:15Z",
     "site":  [
                  {
                      "ciclo":  "202617",
@@ -546,6 +546,22 @@
                                        "type":  "B",
                                        "desc":  "AVON ULTRA COLOUR HIGHLIGHTER POWDER REINVENTION ROSE GOLD",
                                        "cod":  "187747"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Navidad 2026 - Essencial Desejos fem + BC",
+                                       "cod":  "283227"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit Essencial Oud Femenino (EDP + HC)",
+                                       "cod":  "275546"
                                    }
                                ]
                  }
