@@ -1,6 +1,22 @@
 ﻿{
-    "updatedAt":  "2026-11-30T20:06:40Z",
+    "updatedAt":  "2026-11-30T20:49:19Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "BATIDOR PARA CAFE BATI",
+                                       "cod":  "280771"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "SET DE PICOS DE REPOSTERIA",
+                                       "cod":  "282615"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Natura",
