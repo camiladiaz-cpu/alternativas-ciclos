@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-11-30T12:55:51Z",
+    "updatedAt":  "2026-11-30T13:56:42Z",
     "site":  [
                  {
                      "ciclo":  "202617",
@@ -493,6 +493,22 @@
                                        "type":  "B",
                                        "desc":  "Estuche TTA EVERLASTING PARA ELLA EDP",
                                        "cod":  "274214"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "AVON ILUMIN MLT ALICE SHADE 1 5G IMP",
+                                       "cod":  "244353"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "AVON ULTRA COLOUR HIGHLIGHTER POWDER REINVENTION ROSE GOLD",
+                                       "cod":  "187747"
                                    }
                                ]
                  }
