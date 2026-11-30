@@ -1,6 +1,43 @@
 ﻿{
-    "updatedAt":  "2026-11-30T13:56:42Z",
+    "updatedAt":  "2026-11-30T14:22:37Z",
     "site":  [
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Premio Ruta Ciclos Plata",
+                                       "cod":  "296983"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Premio Ruta Ciclos Plata",
+                                       "cod":  "296970"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Premio Ruta Ciclos Oro",
+                                       "cod":  "296971"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Premio Ruta Ciclos Oro",
+                                       "cod":  "296972"
+                                   },
+                                   {
+                                       "type":  "C",
+                                       "desc":  "Premio Ruta Ciclos Oro",
+                                       "cod":  "296947"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202617",
                      "marca":  "Avon",
