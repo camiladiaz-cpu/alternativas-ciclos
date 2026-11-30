@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-11-30T15:41:15Z",
+    "updatedAt":  "2026-11-30T19:06:30Z",
     "site":  [
                  {
                      "ciclo":  "202617",
@@ -562,6 +562,22 @@
                                        "type":  "B",
                                        "desc":  "Kit Essencial Oud Femenino (EDP + HC)",
                                        "cod":  "275546"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "ARMA TU KIT PERFUMERIA AR",
+                                       "cod":  "285898"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Descubrí Avon LovU Date Night",
+                                       "cod":  "275858"
                                    }
                                ]
                  }
