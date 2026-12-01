@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-01T20:45:51Z",
+    "updatedAt":  "2026-12-01T21:27:37Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -674,6 +674,38 @@
                                        "type":  "B",
                                        "desc":  "ESTUCHE X2 TTA TODAY C17 2026 (Plan B)",
                                        "cod":  "274206"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "300 Km/H Electric Edt",
+                                       "cod":  "207448"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "MUSK FRAG EDT INSTINCT 75ML",
+                                       "cod":  "135885"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "KIT CB X2 CONTENEDORES CAROL C17AR",
+                                       "cod":  "296739"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "KIT X3 CONTENEDORES KIDS C17",
+                                       "cod":  "274183"
                                    }
                                ]
                  }
