@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-01T20:09:01Z",
+    "updatedAt":  "2026-12-01T20:45:51Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -626,6 +626,54 @@
                                        "type":  "B",
                                        "desc":  "ESTUCHE X2 ANEW VIT C CREMA X2",
                                        "cod":  "274187"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Anew Sensitive+ Eye Cream Latam",
+                                       "cod":  "207629"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "ANEW POWER CREMA CONTORNO DE OJOS 15G",
+                                       "cod":  "207616"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "KIT CF AC SOLARES FPS CUERPO ROSTRO AR",
+                                       "cod":  "296724"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "KIT CF AC SOLARES FPS CUERPO ROSTRO AR (Plan B)",
+                                       "cod":  "274182"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "ESTUCHE X2 TTA TODAY C17 2026",
+                                       "cod":  "284359"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "ESTUCHE X2 TTA TODAY C17 2026 (Plan B)",
+                                       "cod":  "274206"
                                    }
                                ]
                  }
