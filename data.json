@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-02T15:17:41Z",
+    "updatedAt":  "2026-12-02T15:59:35Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -770,6 +770,22 @@
                                        "type":  "B",
                                        "desc":  "Kit Natura Solar",
                                        "cod":  "272921"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Jabon Liquido Tododía Avellana y Casis",
+                                       "cod":  "86022"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Jabon Liquido Tododía Cereza y Avellana",
+                                       "cod":  "174493"
                                    }
                                ]
                  }
