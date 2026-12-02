@@ -1,6 +1,54 @@
 ﻿{
-    "updatedAt":  "2026-12-02T14:25:23Z",
+    "updatedAt":  "2026-12-02T15:17:41Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "TODODIA COND VERAO 280ML",
+                                       "cod":  "190391"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "TODODIA COND HIDRATACAO 280ML",
+                                       "cod":  "154873"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "TODODIA SPRAY COND VERAO 200ML",
+                                       "cod":  "192102"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "TODODIA ESSENC CABELOS CEREJA AVELA 60ML",
+                                       "cod":  "176406"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "KIT CF TD VERANO KIT SH ACO SPR AR",
+                                       "cod":  "283553"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit Tododia Reparación",
+                                       "cod":  "275547"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Avon",
