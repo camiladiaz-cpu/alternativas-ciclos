@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-02T15:59:35Z",
+    "updatedAt":  "2026-12-02T17:40:43Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -786,6 +786,22 @@
                                        "type":  "B",
                                        "desc":  "Jabon Liquido Tododía Cereza y Avellana",
                                        "cod":  "174493"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "ESTUCHE X2 BS EDT HBW BOLSA AR 43-58",
+                                       "cod":  "284346"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "ESTUCHE X2 BS REAL INT HBW",
+                                       "cod":  "274192"
                                    }
                                ]
                  }
