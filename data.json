@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-02T18:20:45Z",
+    "updatedAt":  "2026-12-02T18:55:39Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -818,6 +818,22 @@
                                        "type":  "B",
                                        "desc":  "AVON POWERSTAY MAT GLIT LAB L�Q ROSE FLA",
                                        "cod":  "135573"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "PROMO OPORTUNIDAD 5 AR",
+                                       "cod":  "283566"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Promo Oportunidad perfumeria (Plan B)",
+                                       "cod":  "281701"
                                    }
                                ]
                  }
