@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-02T19:59:31Z",
+    "updatedAt":  "2026-12-02T20:32:43Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -162,7 +162,12 @@
                                    {
                                        "type":  "C",
                                        "desc":  "Premio Ruta Ciclos Oro",
-                                       "cod":  "296947"
+                                       "cod":  "1"
+                                   },
+                                   {
+                                       "type":  "D",
+                                       "desc":  "Premio Ruta Ciclos Oro",
+                                       "cod":  "2"
                                    }
                                ]
                  },
