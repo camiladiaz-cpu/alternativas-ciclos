@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-02T17:40:43Z",
+    "updatedAt":  "2026-12-02T18:20:45Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -802,6 +802,22 @@
                                        "type":  "B",
                                        "desc":  "ESTUCHE X2 BS REAL INT HBW",
                                        "cod":  "274192"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Avon Powerstay Sparks Lip Colour Scarlet Flame",
+                                       "cod":  "208723"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "AVON POWERSTAY MAT GLIT LAB L�Q ROSE FLA",
+                                       "cod":  "135573"
                                    }
                                ]
                  }
