@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-03T12:12:20Z",
+    "updatedAt":  "2026-12-03T13:09:31Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -839,6 +839,22 @@
                                        "type":  "B",
                                        "desc":  "Promo Oportunidad perfumeria (Plan B)",
                                        "cod":  "281701"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Set de Librería CPV",
+                                       "cod":  "221273"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Porta Brochas CPV",
+                                       "cod":  "174160"
                                    }
                                ]
                  }
