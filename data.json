@@ -1,6 +1,102 @@
 ﻿{
-    "updatedAt":  "2026-12-03T13:09:31Z",
+    "updatedAt":  "2026-12-03T21:24:15Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "TODODIA CREMA NUTRITIVA CORPORAL NOCTURNA RF 400ML LAVANDA Y MANZANILLA",
+                                       "cod":  "121961"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "TODODIA DES HID AMORA VER JABUT RF 400ML",
+                                       "cod":  "87516"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "TODODIA JABON BARRA NOCTURNO 5X90GR LAVANDA Y MANZANILLA",
+                                       "cod":  "121969"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "TDDIA SABBAR CRM AMRVR JAB 5X90G",
+                                       "cod":  "87512"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Navidad 2026 - PPBB",
+                                       "cod":  "283234"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "MMBB",
+                                       "cod":  "275550"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Navidad 2026 - Ekos Pitanga + Bmini",
+                                       "cod":  "283232"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit Ekos Manos",
+                                       "cod":  "275605"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "KIT CF TDNIX HC + BS + JB AR",
+                                       "cod":  "283565"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit Tododia NIX",
+                                       "cod":  "275552"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "AVON GLOSS ALICE SHADE 2 6.5ML IMP",
+                                       "cod":  "244327"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "AVON ULTRA COLOUR LIP GLOSS",
+                                       "cod":  "158886"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Natura",
