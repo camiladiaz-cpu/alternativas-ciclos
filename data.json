@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-04T13:08:29Z",
+    "updatedAt":  "2026-12-04T13:22:53Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -967,6 +967,22 @@
                                        "type":  "B",
                                        "desc":  "ESTUCHE LOV U ROLL ON + EDT CONNECTED + LOCION",
                                        "cod":  "274223"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "TRESELLE ORIGINAL 50M",
+                                       "cod":  "207827"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "AVON LOV U CONNECTED 50ML",
+                                       "cod":  "207550"
                                    }
                                ]
                  }
