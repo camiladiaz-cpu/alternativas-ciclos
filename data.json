@@ -1,6 +1,22 @@
 ﻿{
-    "updatedAt":  "2026-12-04T14:48:14Z",
+    "updatedAt":  "2026-12-04T14:51:27Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "KIT CB X2 ILUM ALL OVER Y GLOSS ROJO AR",
+                                       "cod":  "285922"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit CB Ultra Color",
+                                       "cod":  "275825"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Natura",
