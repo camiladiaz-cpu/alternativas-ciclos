@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-03T21:24:15Z",
+    "updatedAt":  "2026-12-04T13:08:29Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -951,6 +951,22 @@
                                        "type":  "B",
                                        "desc":  "Porta Brochas CPV",
                                        "cod":  "174160"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Avon",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "ESTUCHE X3 LOVU EDT BL ROLL BOLSA AR",
+                                       "cod":  "284364"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "ESTUCHE LOV U ROLL ON + EDT CONNECTED + LOCION",
+                                       "cod":  "274223"
                                    }
                                ]
                  }
