@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-09T02:21:27Z",
+    "updatedAt":  "2026-12-09T15:10:15Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -791,6 +791,11 @@
                                        "type":  "B",
                                        "desc":  "Promo Imbatible C\u0026E",
                                        "cod":  "275818"
+                                   },
+                                   {
+                                       "type":  "C",
+                                       "desc":  "Promo Imbatible C\u0026E II",
+                                       "cod":  "275865"
                                    }
                                ]
                  },
