@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-09T18:27:52Z",
+    "updatedAt":  "2026-12-09T18:30:46Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -1084,6 +1084,22 @@
                                        "type":  "B",
                                        "desc":  "AVON LOV U CONNECTED 50ML",
                                        "cod":  "207550"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202617",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Repuesto Kaiak Clasico Masc",
+                                       "cod":  "56948"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Repuesto Kaiak Urbe Masc",
+                                       "cod":  "56956"
                                    }
                                ]
                  }
