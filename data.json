@@ -1,6 +1,22 @@
 ﻿{
-    "updatedAt":  "2026-12-09T01:02:30Z",
+    "updatedAt":  "2026-12-09T02:15:42Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "Navidad 2026 - Duo pendurables castaña y maracuyá + BC",
+                                       "cod":  "283243"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "Kit Ekos Manos",
+                                       "cod":  "275603"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Avon",
