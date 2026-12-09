@@ -1,6 +1,38 @@
 ﻿{
-    "updatedAt":  "2026-12-09T15:10:15Z",
+    "updatedAt":  "2026-12-09T18:27:52Z",
     "site":  [
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "LUMINA RF SH LISOS 300ML",
+                                       "cod":  "147414"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "LUMINA RF SH ANTIQUEDA 300ML",
+                                       "cod":  "147450"
+                                   }
+                               ]
+                 },
+                 {
+                     "ciclo":  "202618",
+                     "marca":  "Natura",
+                     "plans":  [
+                                   {
+                                       "type":  "A",
+                                       "desc":  "LUMINA RF COND LISOS 300ML",
+                                       "cod":  "147402"
+                                   },
+                                   {
+                                       "type":  "B",
+                                       "desc":  "LUMINA RF COND ANTIQUEDA 300ML",
+                                       "cod":  "147451"
+                                   }
+                               ]
+                 },
                  {
                      "ciclo":  "202618",
                      "marca":  "Natura",
