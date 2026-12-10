@@ -1,5 +1,5 @@
 ﻿{
-    "updatedAt":  "2026-12-09T18:30:46Z",
+    "updatedAt":  "2026-12-10T14:45:04Z",
     "site":  [
                  {
                      "ciclo":  "202618",
@@ -46,6 +46,11 @@
                                        "type":  "B",
                                        "desc":  "Kit Ekos Manos",
                                        "cod":  "275603"
+                                   },
+                                   {
+                                       "type":  "C",
+                                       "desc":  "Kit Ekos maracuyá y castaña",
+                                       "cod":  "275600"
                                    }
                                ]
                  },
