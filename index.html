@@ -108,15 +108,18 @@
     <!-- PANTALLA BIENVENIDA MODAL -->
     <div id="cycle-modal" class="fixed inset-0 z-[100] bg-cover bg-center p-2 transition-all duration-500 flex justify-center items-center" style="background-image: url('https://i.ytimg.com/vi/nB0ozLVYQUI/maxresdefault.jpg');">
         <div class="absolute inset-0 bg-stone-900/50 backdrop-blur-sm"></div>
-        <div class="relative bg-white/95 backdrop-blur-md p-5 rounded-[1.5rem] shadow-xl border border-white/20 max-w-xs w-full text-center animate-fade-in z-10">
+        <div class="relative bg-white/95 backdrop-blur-md p-5 rounded-[1.5rem] shadow-xl border border-white/20 max-w-sm w-full text-center animate-fade-in z-10">
             <h2 class="text-xl font-bold text-text-main mb-0.5 tracking-tight">¡Hola!</h2>
             <p class="text-text-sec text-[11px] mb-4 leading-relaxed">¿En qué ciclo comercial te encontrás?</p>
-            <div class="grid grid-cols-2 gap-2">
-                <button type="button" onclick="selectInitialCiclo('C17')" class="py-2.5 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded-lg transition-all shadow-sm active:scale-95 cursor-pointer text-[11px] uppercase tracking-wider">
+            <div class="grid grid-cols-3 gap-2">
+                <button type="button" onclick="selectInitialCiclo('202617')" class="py-2.5 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded-lg transition-all shadow-sm active:scale-95 cursor-pointer text-[11px] uppercase tracking-wider">
                     Ciclo 17
                 </button>
-                <button type="button" onclick="selectInitialCiclo('C18')" class="py-2.5 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold rounded-lg transition-all shadow-sm active:scale-95 cursor-pointer text-[11px] uppercase tracking-wider">
+                <button type="button" onclick="selectInitialCiclo('202618')" class="py-2.5 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded-lg transition-all shadow-sm active:scale-95 cursor-pointer text-[11px] uppercase tracking-wider">
                     Ciclo 18
+                </button>
+                <button type="button" onclick="selectInitialCiclo('202701')" class="py-2.5 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold rounded-lg transition-all shadow-sm active:scale-95 cursor-pointer text-[11px] uppercase tracking-wider">
+                    Ciclo 1
                 </button>
             </div>
         </div>
@@ -148,14 +151,15 @@
                     </div>
                 </div>
 
-                <div class="w-full sm:w-28">
+                <div class="w-full sm:w-32">
                     <label for="ciclo-select" class="block text-[10px] font-bold uppercase tracking-widest text-text-sec mb-1.5 pl-1">
                         Ciclo
                     </label>
                     <div class="relative">
                         <select id="ciclo-select" class="w-full appearance-none bg-brand-gray border border-gray-200 rounded-xl px-4 py-3 text-sm font-semibold text-text-main focus:outline-none focus:border-brand-orange focus:ring-1 focus:ring-brand-orange transition-colors cursor-pointer shadow-none">
-                            <option value="C17">Ciclo 17</option>
-                            <option value="C18">Ciclo 18</option>
+                            <option value="202617">Ciclo 17</option>
+                            <option value="202618">Ciclo 18</option>
+                            <option value="202701">Ciclo 1</option>
                         </select>
                         <i data-lucide="chevron-down" class="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-text-sec pointer-events-none stroke-[2.5]"></i>
                     </div>
@@ -250,7 +254,7 @@
 
     <script>
         let db = { site: [], gerencias: [], cuotas: {}, stock: {} };
-        let state = { tab: 'Natura', gerenciaId: '', ciclo: 'C17', searchCode: '' };
+        let state = { tab: 'Natura', gerenciaId: '', ciclo: '202617', searchCode: '' };
         let currentFilteredItems = [];
         let selectionMode = false;
         let selectedPlansMap = new Map(); 
@@ -261,11 +265,31 @@
             setupCodeSearch();
         }
 
+        // Normaliza el código de ciclo: '202701' -> 'C1', '202617' -> 'C17', 'C1' -> 'C1'
+        function getShortCicloTag(cicloVal) {
+            const digits = String(cicloVal || '').replace(/\D/g, '');
+            if (!digits) return 'C17';
+            const shortNum = digits.length === 6 ? parseInt(digits.slice(-2), 10) : parseInt(digits, 10);
+            return `C${shortNum}`;
+        }
+
+        // Verifica si un registro del JSON pertenece al ciclo seleccionado
+        function matchesCiclo(itemCiclo, selectedCiclo) {
+            if (!itemCiclo) return true;
+            const itemDigits = String(itemCiclo).replace(/\D/g, '');
+            const selDigits = String(selectedCiclo).replace(/\D/g, '');
+            if (itemDigits.length === 6 && selDigits.length === 6) {
+                return itemDigits === selDigits;
+            }
+            return getShortCicloTag(itemDigits) === getShortCicloTag(selDigits);
+        }
+
         function setupCicloSelect() {
             const sel = document.getElementById('ciclo-select');
             if (sel) {
                 sel.onchange = async e => {
                     state.ciclo = e.target.value;
+                    toggleSelectionMode(false);
                     render();
                 };
             }
@@ -312,10 +336,13 @@
                 if (loadingEl) loadingEl.classList.remove('hidden');
                 if (gridEl) gridEl.classList.add('hidden');
                 
+                const shortTag = getShortCicloTag(state.ciclo);
                 let response = await fetch(`./data.json?v=${new Date().getTime()}`);
                 if (!response.ok) {
-                    const fallbackName = state.ciclo === 'C17' ? './data.json' : `./data_${state.ciclo}.json`;
-                    response = await fetch(`${fallbackName}?v=${new Date().getTime()}`);
+                    response = await fetch(`./data_${state.ciclo}.json?v=${new Date().getTime()}`);
+                }
+                if (!response.ok) {
+                    response = await fetch(`./data_${shortTag}.json?v=${new Date().getTime()}`);
                 }
                 
                 if (!response.ok) throw new Error('No se encontraron los datos del ciclo');
@@ -390,22 +417,23 @@
 
         function getImg(marca, cod) {
             const brand = (marca || '').toString().trim().toLowerCase() === 'avon' ? 'Avon' : 'Natura';
-            const cicloNum = (state.ciclo || 'C17').replace(/\D/g, '');
-            return `./Imagenes/${brand}/C${cicloNum}/${cod}.jpg`;
+            const cicloFolder = getShortCicloTag(state.ciclo);
+            return `./Imagenes/${brand}/${cicloFolder}/${cod}.jpg`;
         }
 
         function handleImageError(img, marca, cod) {
             if (!img.dataset.tryStep) img.dataset.tryStep = "1";
             const step = parseInt(img.dataset.tryStep);
             const brand = (marca || '').toString().trim().toLowerCase() === 'avon' ? 'Avon' : 'Natura';
-            const cicloNum = (state.ciclo || 'C18').replace(/\D/g, '');
+            const cicloFolder = getShortCicloTag(state.ciclo);
             
             const fallbacks = [
-                `./Imagenes/${brand}/C${cicloNum}/${cod}.png`,
-                `./Imagenes/${brand}/C${cicloNum}/${cod}.JPG`,
-                `./Imagenes/${brand}/C${cicloNum}/${cod}.PNG`,
-                `./imagenes/${brand.toLowerCase()}/c${cicloNum}/${cod}.jpg`,
-                `./imagenes/${brand.toLowerCase()}/c${cicloNum}/${cod}.png`,
+                `./Imagenes/${brand}/${cicloFolder}/${cod}.png`,
+                `./Imagenes/${brand}/${cicloFolder}/${cod}.JPG`,
+                `./Imagenes/${brand}/${cicloFolder}/${cod}.PNG`,
+                `./imagenes/${brand.toLowerCase()}/${cicloFolder.toLowerCase()}/${cod}.jpg`,
+                `./imagenes/${brand.toLowerCase()}/${cicloFolder.toLowerCase()}/${cod}.png`,
+                `./Imagenes/${brand}/${state.ciclo}/${cod}.jpg`,
                 `./Imagenes/${brand}/${cod}.jpg`,
                 `./Imagenes/${brand}/${cod}.png`
             ];
@@ -499,12 +527,13 @@
         }
 
         function selectAllInGrid() {
+            const shortTag = getShortCicloTag(state.ciclo);
             currentFilteredItems.forEach(item => {
                 item.plans.forEach(plan => {
                     const brandString = item.marca || item.Marca || 'natura';
                     const uniqueKey = `${brandString}_${state.ciclo}_${plan.cod}_${plan.type}`;
                     const imgUrl = getImg(brandString, plan.cod);
-                    const fileName = `${brandString}_${state.ciclo}_Cod${plan.cod}_Plan${plan.type}.jpg`;
+                    const fileName = `${brandString}_${shortTag}_Cod${plan.cod}_Plan${plan.type}.jpg`;
                     selectedPlansMap.set(uniqueKey, { url: imgUrl, fileName: fileName });
                 });
             });
@@ -538,13 +567,14 @@
 
         async function downloadAllAlternativesLoose() {
             const altItems = [];
+            const shortTag = getShortCicloTag(state.ciclo);
             currentFilteredItems.forEach(item => {
                 item.plans.forEach(plan => {
                     if (plan.type !== 'A') {
                         const brandString = item.marca || item.Marca || 'natura';
                         altItems.push({
                             url: getImg(brandString, plan.cod),
-                            fileName: `${brandString}_${state.ciclo}_Cod${plan.cod}_Plan${plan.type}.jpg`
+                            fileName: `${brandString}_${shortTag}_Cod${plan.cod}_Plan${plan.type}.jpg`
                         });
                     }
                 });
@@ -596,14 +626,8 @@
             }
 
             const rows = [];
-            let allItems = db.site.filter(i => {
-                if (i.ciclo) {
-                    const itemCicloNum = String(i.ciclo).replace(/\D/g, '');
-                    const selectedCicloNum = String(state.ciclo).replace(/\D/g, '');
-                    return itemCicloNum.endsWith(selectedCicloNum);
-                }
-                return true;
-            });
+            let allItems = db.site.filter(i => matchesCiclo(i.ciclo, state.ciclo));
+            const shortTag = getShortCicloTag(state.ciclo);
 
             const selectedGerenciaId = state.gerenciaId;
             const gerenciasToProcess = selectedGerenciaId 
@@ -625,7 +649,7 @@
                         };
 
                         rows.push({
-                            'Ciclo': state.ciclo,
+                            'Ciclo': `${shortTag} (${state.ciclo})`,
                             'Marca': item.marca,
                             'Gerencia': g.name,
                             'Cód. Plan A': planA.cod || '',
@@ -644,7 +668,7 @@
                     });
                 } else {
                     rows.push({
-                        'Ciclo': state.ciclo,
+                        'Ciclo': `${shortTag} (${state.ciclo})`,
                         'Marca': item.marca,
                         'Gerencia': 'Todas',
                         'Cód. Plan A': planA.cod || '',
@@ -665,7 +689,7 @@
 
             const worksheet = XLSX.utils.json_to_sheet(rows);
             worksheet['!cols'] = [
-                { wch: 8 }, { wch: 10 }, { wch: 25 }, 
+                { wch: 14 }, { wch: 10 }, { wch: 25 }, 
                 { wch: 12 }, { wch: 35 }, { wch: 14 },
                 { wch: 12 }, { wch: 35 }, { wch: 14 },
                 { wch: 12 }, { wch: 35 }, { wch: 14 },
@@ -673,10 +697,10 @@
             ];
 
             const workbook = XLSX.utils.book_new();
-            XLSX.utils.book_append_sheet(workbook, worksheet, `Alternativas_${state.ciclo}`);
+            XLSX.utils.book_append_sheet(workbook, worksheet, `Alternativas_${shortTag}`);
 
             const dateStr = new Date().toISOString().slice(0, 10);
-            XLSX.writeFile(workbook, `Alternativas_Natura_y_Avon_${state.ciclo}_${dateStr}.xlsx`);
+            XLSX.writeFile(workbook, `Alternativas_Natura_y_Avon_${shortTag}_${dateStr}.xlsx`);
         }
 
         async function shareImage(btn, itemIdx) {
@@ -686,7 +710,8 @@
             const url = img ? img.src : window.location.origin + window.location.pathname + getImg(state.tab, btn.getAttribute('data-cod'));
             const cod = btn.getAttribute('data-cod');
             const desc = btn.getAttribute('data-desc');
-            const singleFileName = `${state.tab}_${state.ciclo}_Cod${cod}.jpg`;
+            const shortTag = getShortCicloTag(state.ciclo);
+            const singleFileName = `${state.tab}_${shortTag}_Cod${cod}.jpg`;
 
             Swal.fire({
                 title: '¿Qué querés hacer con la placa?',
@@ -720,14 +745,9 @@
 
             grid.innerHTML = '';
 
-            const selectedCicloDigits = String(state.ciclo || '').replace(/\D/g, '');
-
             currentFilteredItems = db.site.filter(i => {
-                if (i.ciclo) {
-                    const itemCicloDigits = String(i.ciclo).replace(/\D/g, '');
-                    // Busca que termine en el ciclo (lee el "202617")
-                    if (!itemCicloDigits.endsWith(selectedCicloDigits)) return false;
-                }
+                if (!matchesCiclo(i.ciclo, state.ciclo)) return false;
+
                 const m = i.marca || i.Marca || i.MARCA || '';
                 const matchesBrand = m.trim().toLowerCase() === state.tab.trim().toLowerCase();
                 if (!matchesBrand) return false;
@@ -747,6 +767,8 @@
                 grid.classList.remove('hidden');
                 empty.classList.add('hidden');
                 empty.classList.remove('flex');
+
+                const shortTag = getShortCicloTag(state.ciclo);
 
                 currentFilteredItems.forEach((item, itemIdx) => {
                     const card = document.createElement('div');
@@ -838,7 +860,7 @@
                         const planLabel = totalPlans > 1 ? `Plan ${plan.type} (${planIdx + 1}/${totalPlans})` : (isMain ? 'Plan Original' : `Plan ${plan.type}`);
                         const uniqueKey = `${brandString}_${state.ciclo}_${plan.cod}_${plan.type}`;
                         const imgUrl = getImg(brandString, plan.cod);
-                        const fileName = `${brandString}_${state.ciclo}_Cod${plan.cod}_Plan${plan.type}.jpg`;
+                        const fileName = `${brandString}_${shortTag}_Cod${plan.cod}_Plan${plan.type}.jpg`;
                         const isChecked = selectedPlansMap.has(uniqueKey) ? 'checked' : '';
 
                         slide.innerHTML = `
