@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:32:21Z",
+  "updatedAt": "2026-12-10T15:33:26Z",
   "site": [
     {
       "marca": "Natura",
@@ -497,6 +497,613 @@
         {
           "cod": "275879",
           "desc": "Kit CB Anew Sérum Power x2",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "296983",
+          "desc": "Premio Ruta Ciclos Plata",
+          "type": "A"
+        },
+        {
+          "cod": "296970",
+          "desc": "Premio Ruta Ciclos Plata",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "296971",
+          "desc": "Premio Ruta Ciclos Oro",
+          "type": "A"
+        },
+        {
+          "cod": "296972",
+          "desc": "Premio Ruta Ciclos Oro",
+          "type": "B"
+        },
+        {
+          "cod": "1",
+          "desc": "Premio Ruta Ciclos Oro",
+          "type": "C"
+        },
+        {
+          "cod": "2",
+          "desc": "Premio Ruta Ciclos Oro",
+          "type": "D"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "285861",
+          "desc": "kit latin attitude wishes",
+          "type": "A"
+        },
+        {
+          "cod": "207535",
+          "desc": "Latin Attitude wishes",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282851",
+          "desc": "Regalo Rutina Mamá y bebé",
+          "type": "A"
+        },
+        {
+          "cod": "270283",
+          "desc": "Regalo Mamá y bebé Colonia",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282836",
+          "desc": "Navidad 2026 - Essencial Exclusivo fem + BC",
+          "type": "A"
+        },
+        {
+          "cod": "272884",
+          "desc": "Kit Essencial Mirra Fem",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "283585",
+          "desc": "Kit CB Homem Cor.agio Elixir",
+          "type": "A"
+        },
+        {
+          "cod": "272882",
+          "desc": "Kit CB Homem Essence",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "283681",
+          "desc": "KRISKA CJ DRAMA NAVIDAD ARG 2026",
+          "type": "A"
+        },
+        {
+          "cod": "272883",
+          "desc": "KIT KRISKA DRAMA AR C17 (PLAN B)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282847",
+          "desc": "Kit tododia granada y almendras glas",
+          "type": "A"
+        },
+        {
+          "cod": "281678",
+          "desc": "Kit tododia frambuesa",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282840",
+          "desc": "Jabones regalables",
+          "type": "A"
+        },
+        {
+          "cod": "2831",
+          "desc": "Jabones tododia frambuesa",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282835",
+          "desc": "Tododia Granada y almendras glaseadas",
+          "type": "A"
+        },
+        {
+          "cod": "270306",
+          "desc": "Tododia frambuesa",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282854",
+          "desc": "Tododia Cabellos Mangorosa Completo",
+          "type": "A"
+        },
+        {
+          "cod": "270310",
+          "desc": "Tododia Cabellos Frambuesa Completo",
+          "type": "B"
+        },
+        {
+          "cod": "270289",
+          "desc": "Tododia Cabellos Frambuesa Basico",
+          "type": "C"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282849",
+          "desc": "Navidad 2026 - Naturé natal + BC",
+          "type": "A"
+        },
+        {
+          "cod": "281694",
+          "desc": "Kit Naturé",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "285859",
+          "desc": "Promo Oportunidad Cabellos",
+          "type": "A"
+        },
+        {
+          "cod": "274197",
+          "desc": "Promo Oportunidad Cabellos (Plan B)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282843",
+          "desc": "Navidad 2026 - Essencial Exclusivo masc",
+          "type": "A"
+        },
+        {
+          "cod": "272913",
+          "desc": "Kit Essencial Exclusivo Masc Eau de parfum",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "73572",
+          "desc": "Ekos Frescor Castaña 150ml",
+          "type": "A"
+        },
+        {
+          "cod": "162209",
+          "desc": "Ekos Frescor Cacao 150ml",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "214423",
+          "desc": "Homem Cor.agio Elixir",
+          "type": "A"
+        },
+        {
+          "cod": "59848",
+          "desc": "Homem Essence",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "282844",
+          "desc": "Una Elegance EDP 75ml",
+          "type": "A"
+        },
+        {
+          "cod": "272915",
+          "desc": "Luna Radiante EDT 75ml",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "178858",
+          "desc": "Natura Solar Stick incoloro FPS 50 15 g",
+          "type": "A"
+        },
+        {
+          "cod": "134189",
+          "desc": "Chronos D Protector Solar FPS50 50ml",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "177404",
+          "desc": "protector solar bifasico",
+          "type": "A"
+        },
+        {
+          "cod": "178865",
+          "desc": "NATURA SOLAR SOLAR BIFASICO FPS 30 200ML",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "69817",
+          "desc": "EKOS PULPA PIES CASTANHA 75G",
+          "type": "A"
+        },
+        {
+          "cod": "80967",
+          "desc": "EKOS HID MAOS MARACUJA 75G ARG",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "283587",
+          "desc": "Kit Lumina Antiseñales",
+          "type": "A"
+        },
+        {
+          "cod": "272893",
+          "desc": "Kit Lumina Anticaída y Crecimiento",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "284347",
+          "desc": "ESTUCHE X2 ATT FOR HER C17 2026",
+          "type": "A"
+        },
+        {
+          "cod": "274214",
+          "desc": "Estuche TTA EVERLASTING PARA ELLA EDP",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "284307",
+          "desc": "ESTUCHE X2 ANEW VIT C 2026 AR",
+          "type": "A"
+        },
+        {
+          "cod": "274187",
+          "desc": "ESTUCHE X2 ANEW VIT C CREMA X2",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "207629",
+          "desc": "Anew Sensitive+ Eye Cream Latam",
+          "type": "A"
+        },
+        {
+          "cod": "207616",
+          "desc": "ANEW POWER CREMA CONTORNO DE OJOS 15G",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "296724",
+          "desc": "KIT CF AC SOLARES FPS CUERPO ROSTRO AR",
+          "type": "A"
+        },
+        {
+          "cod": "274182",
+          "desc": "KIT CF AC SOLARES FPS CUERPO ROSTRO AR (Plan B)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "284359",
+          "desc": "ESTUCHE X2 TTA TODAY C17 2026",
+          "type": "A"
+        },
+        {
+          "cod": "274206",
+          "desc": "ESTUCHE X2 TTA EVERLASTING (Plan B)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "207448",
+          "desc": "300 Km/H Electric Edt",
+          "type": "A"
+        },
+        {
+          "cod": "135885",
+          "desc": "MUSK FRAG EDT INSTINCT 75ML",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "296739",
+          "desc": "KIT CB X2 CONTENEDORES CAROL C17AR",
+          "type": "A"
+        },
+        {
+          "cod": "274183",
+          "desc": "KIT X3 CONTENEDORES KIDS C17",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "283561",
+          "desc": "Kit x4 Natura Solar",
+          "type": "A"
+        },
+        {
+          "cod": "272921",
+          "desc": "Kit Natura Solar",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "86022",
+          "desc": "Jabon Liquido Tododía Avellana y Casis",
+          "type": "A"
+        },
+        {
+          "cod": "174493",
+          "desc": "Jabon Liquido Tododía Cereza y Avellana",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "284346",
+          "desc": "ESTUCHE X2 BS EDT HBW BOLSA AR 43-58",
+          "type": "A"
+        },
+        {
+          "cod": "274192",
+          "desc": "ESTUCHE X2 BS REAL INT HBW",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "208723",
+          "desc": "Avon Powerstay Sparks Lip Colour Scarlet Flame",
+          "type": "A"
+        },
+        {
+          "cod": "135573",
+          "desc": "AVON POWERSTAY MAT GLIT LAB L�Q ROSE FLA",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "283566",
+          "desc": "PROMO OPORTUNIDAD 5 AR",
+          "type": "A"
+        },
+        {
+          "cod": "281701",
+          "desc": "Promo Oportunidad perfumeria (Plan B)",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "221273",
+          "desc": "Set de Librería CPV",
+          "type": "A"
+        },
+        {
+          "cod": "174160",
+          "desc": "Porta Brochas CPV",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "284364",
+          "desc": "ESTUCHE X3 LOVU EDT BL ROLL BOLSA AR",
+          "type": "A"
+        },
+        {
+          "cod": "274223",
+          "desc": "ESTUCHE LOV U ROLL ON + EDT CONNECTED + LOCION",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "207827",
+          "desc": "TRESELLE ORIGINAL 50M",
+          "type": "A"
+        },
+        {
+          "cod": "207550",
+          "desc": "AVON LOV U CONNECTED 50ML",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202617",
+      "plans": [
+        {
+          "cod": "56948",
+          "desc": "Repuesto Kaiak Clasico Masc",
+          "type": "A"
+        },
+        {
+          "cod": "56956",
+          "desc": "Repuesto Kaiak Urbe Masc",
           "type": "B"
         }
       ]
