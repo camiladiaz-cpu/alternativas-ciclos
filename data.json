@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:45:06Z",
+  "updatedAt": "2026-12-10T15:58:53Z",
   "site": [
     {
       "marca": "Natura",
@@ -1104,22 +1104,6 @@
         {
           "cod": "56956",
           "desc": "Repuesto Kaiak Urbe Masc",
-          "type": "B"
-        }
-      ]
-    },
-    {
-      "marca": "Natura",
-      "ciclo": "202701",
-      "plans": [
-        {
-          "cod": "186",
-          "desc": "homem coragio",
-          "type": "A"
-        },
-        {
-          "cod": "268797",
-          "desc": "homem",
           "type": "B"
         }
       ]
