@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:08:10Z",
+  "updatedAt": "2026-12-10T17:40:56Z",
   "site": [
     {
       "marca": "Natura",
@@ -498,6 +498,11 @@
           "cod": "275879",
           "desc": "Kit CB Anew Sérum Power x2",
           "type": "B"
+        },
+        {
+          "cod": "275827",
+          "desc": "Kit CB Anew Sérum Platinum x2",
+          "type": "C"
         }
       ]
     },
