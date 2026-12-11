@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:09:31Z",
+  "updatedAt": "2026-12-11T12:10:18Z",
   "site": [
     {
       "marca": "Natura",
@@ -1182,13 +1182,13 @@
       "ciclo": "202701",
       "plans": [
         {
-          "cod": "207448",
-          "desc": "300 KM/H ELECTRIC EDT",
+          "cod": "299838",
+          "desc": "KIT 300 KM/H ELECTRIC EDT",
           "type": "A"
         },
         {
-          "cod": "207601",
-          "desc": "300 KM/H BOOST EDT",
+          "cod": "274193",
+          "desc": "KIT 300 KM/H BOOST EDT",
           "type": "B"
         }
       ]
@@ -1205,22 +1205,6 @@
         {
           "cod": "207690",
           "desc": "ANEW PROTECT SOL LOC FAC MEDIO FPS50 40G",
-          "type": "B"
-        }
-      ]
-    },
-    {
-      "marca": "Avon",
-      "ciclo": "202701",
-      "plans": [
-        {
-          "cod": "207644",
-          "desc": "Avon Serum Foundation Natural Redisign 310N",
-          "type": "A"
-        },
-        {
-          "cod": "207645",
-          "desc": "AVON MC SERUM BASE ACABADO NATURAL 310NF",
           "type": "B"
         }
       ]
