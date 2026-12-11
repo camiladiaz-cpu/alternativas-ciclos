@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:40:56Z",
+  "updatedAt": "2026-12-11T11:04:52Z",
   "site": [
     {
       "marca": "Natura",
@@ -1109,6 +1109,214 @@
         {
           "cod": "56956",
           "desc": "Repuesto Kaiak Urbe Masc",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "181134",
+          "desc": "TODODIA DES ROLLON NOIT DE VERAO 70ML",
+          "type": "A"
+        },
+        {
+          "cod": "189409",
+          "desc": "TODODIA DES ROLLON MANGA ROSA 70ML",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "181138",
+          "desc": "TODODIA SAB BAR NOIT DE VERAO 5X90G",
+          "type": "A"
+        },
+        {
+          "cod": "2835",
+          "desc": "TODODIA SAB BARRA FLIMAO 5X90G PM",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "148449",
+          "desc": "LUMINA COND SPRAY BRI COR 150ML TERC",
+          "type": "A"
+        },
+        {
+          "cod": "147434",
+          "desc": "LUMINA SPRAY HIDRA 150ML PS",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "116582",
+          "desc": "LUNA ABSOLUTA 75ML EDT LTM",
+          "type": "A"
+        },
+        {
+          "cod": "116583",
+          "desc": "LUNA CLASICO",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "207448",
+          "desc": "300 KM/H ELECTRIC EDT",
+          "type": "A"
+        },
+        {
+          "cod": "207601",
+          "desc": "300 KM/H BOOST EDT",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "172101",
+          "desc": "Anew Power Protinol Ampollas",
+          "type": "A"
+        },
+        {
+          "cod": "207690",
+          "desc": "ANEW PROTECT SOL LOC FAC MEDIO FPS50 40G",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "207644",
+          "desc": "Avon Serum Foundation Natural Redisign 310N",
+          "type": "A"
+        },
+        {
+          "cod": "207645",
+          "desc": "AVON MC SERUM BASE ACABADO NATURAL 310NF",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "207543",
+          "desc": "BLACK SUEDE EDT REVAMP",
+          "type": "A"
+        },
+        {
+          "cod": "236362",
+          "desc": "MUSK EDT PROVISORIO M 75ML",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "222091",
+          "desc": "AVON SUPERSHOCK REGULAR MASCARA RESTAGE",
+          "type": "A"
+        },
+        {
+          "cod": "158889",
+          "desc": "AVON OJOS MASCARA ULTRA VOLUME A PRUEBA",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "299823",
+          "desc": "KIT CB X3 AT NUTRICION SH ACO COMBING AR",
+          "type": "A"
+        },
+        {
+          "cod": "274226",
+          "desc": "KIT CB X3 AT SH ACO COMBING AR",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "299791",
+          "desc": "KIT CB EXTRALASTING CAPPUCCINO ARG",
+          "type": "A"
+        },
+        {
+          "cod": "274195",
+          "desc": "KIT CB EXTRALASTING MAUVE ICE ARG",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "208699",
+          "desc": "AT Nutrición Completa Shampoo 300ml",
+          "type": "A"
+        },
+        {
+          "cod": "207808",
+          "desc": "AT Bond Repair Shampoo 300ml",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "299870",
+          "desc": "POWER STAY GEL LINER S.A - BLACK SHIMMER",
+          "type": "A"
+        },
+        {
+          "cod": "274225",
+          "desc": "H REF RETRACT BLACK 28G",
           "type": "B"
         }
       ]
