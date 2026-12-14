@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:41:57Z",
+  "updatedAt": "2026-12-14T14:17:56Z",
   "site": [
     {
       "marca": "Natura",
@@ -323,6 +323,11 @@
           "cod": "275546",
           "desc": "Kit Essencial Oud Femenino (EDP + HC)",
           "type": "B"
+        },
+        {
+          "cod": "275615",
+          "desc": "Kit Essencial Exclusivo Fem",
+          "type": "C"
         }
       ]
     },
