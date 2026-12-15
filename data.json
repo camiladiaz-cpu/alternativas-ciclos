@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T16:28:14Z",
+  "updatedAt": "2026-12-15T18:38:18Z",
   "site": [
+    {
+      "marca": "Natura",
+      "ciclo": "202618",
+      "plans": [
+        {
+          "cod": "212717",
+          "desc": "EKOS SAB BAR PITANGA 4X100G",
+          "type": "A"
+        },
+        {
+          "cod": "179432",
+          "desc": "EKOS SAB BAR SORTIDOS 4X100G",
+          "type": "B"
+        }
+      ]
+    },
     {
       "marca": "Natura",
       "ciclo": "202618",
