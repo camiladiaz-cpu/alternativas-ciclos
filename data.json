@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:50:31Z",
+  "updatedAt": "2026-12-15T16:28:14Z",
   "site": [
     {
       "marca": "Natura",
@@ -716,6 +716,17 @@
           "cod": "274229",
           "desc": "Promo Oportunidad Cuerpo (Plan B)",
           "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "229386",
+          "desc": "Natura Solar Duo Bronze",
+          "type": "A"
         }
       ]
     }
