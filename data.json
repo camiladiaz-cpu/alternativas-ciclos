@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T12:41:08Z",
+  "updatedAt": "2026-12-16T12:51:13Z",
   "site": [
+    {
+      "marca": "Avon",
+      "ciclo": "202618",
+      "plans": [
+        {
+          "cod": "285909",
+          "desc": "KIT CB X14 AERO MASC AR",
+          "type": "A"
+        },
+        {
+          "cod": "275872",
+          "desc": "KIT CB X14 AERO MASC AR II",
+          "type": "B"
+        }
+      ]
+    },
     {
       "marca": "Natura",
       "ciclo": "202618",
