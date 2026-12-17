@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T15:57:24Z",
+  "updatedAt": "2026-12-17T17:28:25Z",
   "site": [
+    {
+      "marca": "Avon",
+      "ciclo": "202618",
+      "plans": [
+        {
+          "cod": "207712",
+          "desc": "EXCLUSIVE FOR HIM IMPERFECT 2025 EDT 75ML ARG CPE",
+          "type": "A"
+        },
+        {
+          "cod": "207493",
+          "desc": "Exclusive Quest Edt",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Avon",
+      "ciclo": "202618",
+      "plans": [
+        {
+          "cod": "135820",
+          "desc": "Exclusive In Black Edt Redesign Latam",
+          "type": "A"
+        },
+        {
+          "cod": "201546",
+          "desc": "Exclusive Admirable (Ex Icon)",
+          "type": "B"
+        }
+      ]
+    },
     {
       "marca": "Avon",
       "ciclo": "202618",
