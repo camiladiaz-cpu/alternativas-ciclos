@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:57:32Z",
+  "updatedAt": "2026-12-23T18:13:16Z",
   "site": [
     {
       "marca": "Natura",
@@ -843,6 +843,22 @@
         {
           "cod": "275591",
           "desc": "KIT CB BP EKOS MANOS PIES",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202702A",
+      "plans": [
+        {
+          "cod": "160216",
+          "desc": "HOMEM SHAMPOO ANTICAIDA",
+          "type": "A"
+        },
+        {
+          "cod": "176282",
+          "desc": "HOMEM SHAMPOO CABELLO Y CUERPO",
           "type": "B"
         }
       ]
