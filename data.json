@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:41:30Z",
+  "updatedAt": "2026-12-23T16:57:32Z",
   "site": [
     {
       "marca": "Natura",
@@ -812,6 +812,38 @@
           "cod": "229386",
           "desc": "Natura Solar Duo Bronze",
           "type": "A"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202702A",
+      "plans": [
+        {
+          "cod": "299866",
+          "desc": "KIT CB OZD EKOS HOMEM CORAGIO",
+          "type": "A"
+        },
+        {
+          "cod": "275534",
+          "desc": "KIT CB OZD EKOS HOMEM CORAGIO",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202702A",
+      "plans": [
+        {
+          "cod": "299809",
+          "desc": "KIT CB BP EKOS MANOS PIES",
+          "type": "A"
+        },
+        {
+          "cod": "275591",
+          "desc": "KIT CB BP EKOS MANOS PIES",
+          "type": "B"
         }
       ]
     }
