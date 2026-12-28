@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:56:45Z",
+  "updatedAt": "2026-12-28T19:07:48Z",
   "site": [
     {
       "marca": "Natura",
@@ -907,6 +907,22 @@
         {
           "cod": "93641",
           "desc": "Essencial Oud Fem",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "287290",
+          "desc": "KIT CF CHRONOS ANTIOLEOSIDAD AR",
+          "type": "A"
+        },
+        {
+          "cod": "272927",
+          "desc": "Kit Chronos",
           "type": "B"
         }
       ]
