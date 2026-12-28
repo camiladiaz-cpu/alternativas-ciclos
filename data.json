@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:41:13Z",
+  "updatedAt": "2026-12-28T18:43:18Z",
   "site": [
     {
       "marca": "Natura",
@@ -859,6 +859,22 @@
         {
           "cod": "176282",
           "desc": "HOMEM SHAMPOO CABELLO Y CUERPO",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "287303",
+          "desc": "Kit CB Essencial Floral",
+          "type": "A"
+        },
+        {
+          "cod": "272911",
+          "desc": "Kit CB Essencial Oud",
           "type": "B"
         }
       ]
