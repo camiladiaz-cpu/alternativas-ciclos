@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:43:18Z",
+  "updatedAt": "2026-12-28T18:56:45Z",
   "site": [
     {
       "marca": "Natura",
@@ -875,6 +875,38 @@
         {
           "cod": "272911",
           "desc": "Kit CB Essencial Oud",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "287291",
+          "desc": "KIT CB OZD CHRONOS SOLAR AR",
+          "type": "A"
+        },
+        {
+          "cod": "272914",
+          "desc": "KIT CB OZD CHRONOS SOLAR AR",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "93620",
+          "desc": "Essencial Exclusivo Floral Eau de Parfum Femenino 100ml",
+          "type": "A"
+        },
+        {
+          "cod": "93641",
+          "desc": "Essencial Oud Fem",
           "type": "B"
         }
       ]
