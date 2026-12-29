@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:39:24Z",
+  "updatedAt": "2026-12-29T21:08:27Z",
   "site": [
     {
       "marca": "Natura",
@@ -939,6 +939,22 @@
         {
           "cod": "272925",
           "desc": "Kit Ekos ACAI",
+          "type": "B"
+        }
+      ]
+    },
+    {
+      "marca": "Natura",
+      "ciclo": "202701",
+      "plans": [
+        {
+          "cod": "83322",
+          "desc": "Ilia Secreto 50ml",
+          "type": "A"
+        },
+        {
+          "cod": "173421",
+          "desc": "Ilia Jardin Secreto 50 ml",
           "type": "B"
         }
       ]
